@@ -1,0 +1,10 @@
+# Compiled output
+bin/
+*.class
+
+# Eclipse / OS files
+.settings/
+.metadata/
+desktop.ini
+Thumbs.db
+.DS_Store
